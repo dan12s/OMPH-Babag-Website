@@ -1,0 +1,291 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: white;
+            padding: 20px 40px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #003f87 0%, #0052cc 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 40px;
+            flex-shrink: 0;
+            border: 3px solid #003f87;
+        }
+
+        .logo img {
+            width: 130%;
+            height: auto;
+            border-radius: 50%;
+        }
+
+        .church-info h1 {
+            font-size: 20px;
+            color: #003f87;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .church-info p {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .nav-menu {
+            background: linear-gradient(90deg, #003f87 0%, #0052cc 100%);
+            border-radius: 50px;
+            padding: 12px 35px;
+            display: flex;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+        }
+
+        .content-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .main-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-header {
+            background-color: white;
+            padding: 15px 20px;
+            border-bottom: 3px solid #003f87;
+            font-size: 18px;
+            font-weight: bold;
+            color: #003f87;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .church-image {
+            width: 100%;
+            height: 300px;
+            background-color: #ddd;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 14px;
+        }
+
+        .schedule-group {
+            margin-bottom: 20px;
+        }
+
+        .schedule-header {
+            background: linear-gradient(90deg, #ffc107 0%, #ffb800 100%);
+            color: #003f87;
+            padding: 10px 15px;
+            font-weight: bold;
+            font-size: 14px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        .schedule-item {
+            padding: 8px 0;
+            font-size: 13px;
+            color: #333;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .schedule-item:last-child {
+            border-bottom: none;
+        }
+
+        .schedule-day {
+            color: #003f87;
+            font-weight: bold;
+        }
+
+        .schedule-time {
+            color: #0052cc;
+            font-weight: bold;
+            display: block;
+            margin-top: 3px;
+        }
+
+        .bottom-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .publication-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .publication-header {
+            background-color: white;
+            padding: 10px 15px;
+            border-bottom: 2px solid #999;
+            font-size: 13px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .publication-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #555 0%, #333 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 13px;
+        }
+
+        .publication-body {
+            padding: 20px;
+            background-color: white;
+        }
+
+        .publication-body p {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .transparency-card {
+            background: linear-gradient(135deg, #003f87 0%, #0052cc 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 380px;
+            overflow: hidden;
+            position: relative;
+            color: white;
+        }
+
+        .transparency-content {
+            text-align: right;
+            position: relative;
+            z-index: 2;
+            padding: 40px;
+            font-weight: bold;
+        }
+
+        .transparency-label {
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        .transparency-text {
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .transparency-card::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+
+        @media (max-width: 1024px) {
+            .main-section {
+                grid-template-columns: 1fr;
+            }
+
+            .bottom-section {
+                grid-template-columns: 1fr;
+            }
+
+            .header {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .logo-section {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 15px 20px;
+            }
+
+            .nav-menu {
+                gap: 15px;
+                padding: 10px 20px;
+            }
+
+            .nav-menu a {
+                font-size: 13px;
+            }
+
+            .logo {
+                width: 70px;
+                height: 70px;
+                font-size: 30px;
+            }
+
+            .church-info h1 {
+                font-size: 16px;
+            }
+
+            .bottom-section {
+                gap: 20px;
+            }
+        }
